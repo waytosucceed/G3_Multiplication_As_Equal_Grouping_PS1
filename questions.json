@@ -1,0 +1,128 @@
+{
+  "heading": "G3_Understanding Equal Groups",
+  "topics": [
+    {
+      "heading": "Understanding Equal Groups",
+      "questions": [
+  {
+    "questionNo": "Q1",
+    "question": ["Arya is arranging oranges in the grocery shop.<br>Which picture shows oranges placed in groups?"],
+    "options": [
+      {"image": "./assests/images/question/1.png"},
+      {"image": "./assests/images/question/2.png"},
+      {"image": "./assests/images/question/3.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["Arya is arranging juice cans for customers.<br>Which picture shows juice cans arranged in groups?"],
+    "options": [
+      {"image": "./assests/images/question/4.png"},
+      {"image": "./assests/images/question/5.png"},
+      {"image": "./assests/images/question/6.png"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["Arya is placing bread loaves on the counter.<br>Which picture shows bread loaves arranged in groups?"],
+    "options": [
+      {"image": "./assests/images/question/7.png"},
+      {"image": "./assests/images/question/8.png"},
+      {"image": "./assests/images/question/9.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["Arya packs oranges into small baskets.<br>Look at the baskets and fill in the blank box.<br><img width='50%' src='./assests/images/question/10.png'><br>Total number of groups of oranges = ______"],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["Arya places juice cans in crates.<br>Look at the crates and fill in the blank box.<br><img width='50%' src='./assests/images/question/11.png'><br>Total number of groups of juice cans = ______"],
+    "input": [""],
+    "answer": ["2"]
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["Arya keeps bread loaves in baskets.<br>Look at the baskets and fill in the blank box.<br><img width='50%' src='./assests/images/question/12.png'><br>Total number of groups of bread Loaves= ______"],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["Arya arranges apples in baskets.<br>Look at the baskets and fill in the blank box.<br><img width='50%' src='./assests/images/question/13.png'><br>Total number of apples in each basket = ______"],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["Arya places juice cans in crates.<br>Look at the crates and fill in the blank box.<br><img width='50%' src='./assests/images/question/14.png'><br>Total number of juice cans in each crate = ______"],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["Arya keeps oranges in baskets.<br>Look at the baskets and fill in the blank box.<br><img width='50%' src='./assests/images/question/15.png'><br>Total number of oranges in each basket= ______"],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["Arya arranges juice bottles in crates.<br>Which statement describes the crates correctly?"],
+    "options": [
+      {"text": "2 groups of 4 juice bottles"},
+      {"text": "4 groups of 2 juice bottles"},
+      {"text": "3 groups of 2 juice bottles"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["Arya places cupcakes on trays.<br>Which statement describes the trays correctly?"],
+    "options": [
+      {"text": "3 groups of 3 cupcakes"},
+      {"text": "2 groups of 3 cupcakes"},
+      {"text": "3 groups of 2 cupcakes"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["Arya keeps oranges in baskets.<br>Which statement describes the baskets correctly?"],
+    "options": [
+      {"text": "2 groups of 4 oranges"},
+      {"text": "4 groups of 3 oranges"},
+      {"text": "3 groups of 4 oranges"}
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["Arya arranges juice glasses on trays.<br>Look at the figure and fill in the blanks.<br><img width='50%' src='./assests/images/question/19.png'><br>______ groups of ______ juice glasses"],
+    "input": ["",""],
+    "answer": ["3","2"]
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["Arya places apples in baskets.<br>Look at the figure and fill in the blanks.<br><img width='50%' src='./assests/images/question/21.png'><br>______ groups of ______ apples"],
+    "input": ["",""],
+    "answer": ["2","4"]
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["Arya keeps bread loaves in trays.<br>Look at the figure and fill in the blanks.<br><img width='50%' src='./assests/images/question/23.png'><br>______ groups of ______ bread loaves"],
+    "input": ["",""],
+    "answer": ["3","3"]
+  }
+]
+
+    }
+  ]
+}
